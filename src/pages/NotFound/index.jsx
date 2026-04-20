@@ -1,0 +1,1 @@
+export const NotFound = () => <h2 style={{ color: 'tomato' }}>404 - Page Not Found</h2>

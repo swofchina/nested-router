@@ -1,0 +1,1 @@
+export const Service = () => <h2>Service</h2>
